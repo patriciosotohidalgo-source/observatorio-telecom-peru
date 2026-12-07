@@ -167,7 +167,7 @@ st.markdown(f"""
 
 f1, f2, f3 = st.columns([1, 2.2, 2.2])
 year = f1.selectbox("Año", list(range(LAST_YEAR, FIRST_YEAR - 1, -1)), index=0)
-ops = f2.multiselect("Operadoras", OPERATORS, default=OPERATORS[:4], format_func=OP_LABEL.get)
+ops = f2.multiselect("Operadoras", OPERATORS, default=OPERATORS, format_func=OP_LABEL.get)
 indicator = f3.selectbox("Indicador del mapa", list(INDICATORS), format_func=lambda k: INDICATORS[k][0])
 
 if not ops:
